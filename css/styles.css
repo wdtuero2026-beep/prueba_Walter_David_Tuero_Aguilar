@@ -1,0 +1,79 @@
+#header {
+    background-color: green;
+    width: 100%;
+    position: sticky;
+}
+.logo {
+    float: left;
+    margin-right: 20px;
+    position: sticky;
+}
+.logo img{
+    width: 150px;
+    height: 200px;
+}
+h1, p {
+  padding-top: 20px;
+}
+#escenario {
+    background-color:aqua;
+    position: relative;
+}
+.sol img {
+    position: absolute;
+    width: 100px;
+    top: 2px;
+    right: 20px;
+}
+.nubes {
+    display: flex;
+    position: relative;
+    gap: 100px;
+}
+.nubes img {
+    width: 200px;
+}
+.pajaros img{
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    top: 30px;
+    left: 150px;
+    width: 100px;
+}
+.globo {
+    width: 100px;
+
+}
+.globo img {
+    position: fixed;
+    width: 100px;
+    top: 300px;
+    right: 20px;
+}
+#montanas {
+    position: relative;
+    display: flex;
+}
+#montanas img {
+    width: 300px;
+    position: absolute;
+}
+#montanas  {
+
+}
+#bosque {
+
+}
+#construcciones {
+
+}
+#rio {
+
+}
+#carretera {
+
+}
+#flores {
+
+}
